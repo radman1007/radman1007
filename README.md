@@ -41,9 +41,9 @@ ___
 
 <ul>
   <li>
-    🚧 <strong>Loko</strong> (Coming Soon)
+    🚧 <strong>LUKO</strong>
     <br/>
-    🔗 Launching soon...
+    🔗 <a href="https://luko.ir/">aida-beuty7.ir</a>
   </li>
 
   <li>
